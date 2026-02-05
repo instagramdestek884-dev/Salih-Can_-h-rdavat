@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Salih Can Hırdavat İzmir - Profesyonel hırdavat, elektrikli el aletleri ve iş makineleri. Akülü testere, budama makası, polisaj makinesi ve daha fazlası. WhatsApp'tan hemen bilgi alın.">
+    <meta name="keywords" content="hırdavat izmir, elektrikli el aletleri, akülü testere, budama makası, polisaj makinesi, salih can hırdavat, konak hırdavat">
+    <meta name="author" content="Salih Can Hırdavat">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://salihcanhirdavat.com">
+    <meta property="og:title" content="Salih Can Hırdavat | İzmir Konak - Profesyonel El Aletleri">
+    <meta property="og:description" content="Kaliteli hırdavat ve elektrikli el aletleri. WhatsApp'tan hemen bilgi alın, görüntülü görüşme ile ürün tanıtımı.">
+    
+    <title>Salih Can Hırdavat | İzmir Konak - Profesyonel El Aletleri & Hırdavat</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-dark: #0a0a0a;
+            --secondary-dark: #1a1a1a;
+            --accent-gold: #d4af37;
+            --accent-gold-light: #f4d03f;
+            --text-light: #f5f5f5;
+            --text-gray: #b0b0b0;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--primary-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--primary-dark);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-gold);
+            border-radius: 4px;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            transition: var(--transition);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        .logo::before {
+            content: "⚡";
+            font-size: 1.8rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-gold);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-gold);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--accent-gold);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--secondary-dark) 100%);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--text-light) 0%, var(--accent-gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: var(--text-gray);
+            margin-bottom: 2rem;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid var(--accent-gold);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: var(--accent-gold);
+            margin-bottom: 2rem;
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease-out 0.6s both;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 2px solid transparent;
+        }
+
+        .btn-primary {
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--accent-gold);
+            border-color: var(--accent-gold);
+        }
+
+        .btn-secondary:hover {
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Features Section */
+        .features {
+            padding: 3rem 2rem;
+            background: var(--secondary-dark);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 2rem;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-gold);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent-gold);
+        }
+
+        .feature-card h3 {
+            color: var(--accent-gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-card p {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        /* Products Section */
+        .products-section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--accent-gold);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--accent-gold);
+        }
+
+        .section-header p {
+            color: var(--text-gray);
+            max-width: 600px;
+            margin: 1.5rem auto 0;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--secondary-dark);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            transition: var(--transition);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            border-color: var(--accent-gold);
+        }
+
+        .product-image-container {
+            position: relative;
+            height: 300px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            padding: 1rem;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-image {
+            transform: scale(1.05);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-title {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .product-description {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        .product-features {
+            list-style: none;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .product-features li {
+            color: var(--text-gray);
+            font-size: 0.85rem;
+            margin-bottom: 0.3rem;
+            padding-left: 1.2rem;
+            position: relative;
+        }
+
+        .product-features li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent-gold);
+            font-weight: bold;
+        }
+
+        .video-call-note {
+            background: rgba(212, 175, 55, 0.1);
+            border-left: 3px solid var(--accent-gold);
+            padding: 0.5rem;
+            margin-bottom: 1rem;
+            font-size: 0.8rem;
+            color: var(--accent-gold-light);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .whatsapp-btn {
+            width: 100%;
+            padding: 1rem;
+            background: #25D366;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        .whatsapp-btn:hover {
+            background: #128C7E;
+            transform: scale(1.02);
+        }
+
+        /* About Section */
+        .about-section {
+            background: linear-gradient(135deg, var(--secondary-dark) 0%, var(--primary-dark) 100%);
+            padding: 5rem 2rem;
+            position: relative;
+        }
+
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            font-size: 2.5rem;
+            color: var(--accent-gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content p {
+            color: var(--text-gray);
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(212, 175, 55, 0.05);
+            border-radius: 10px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            display: block;
+        }
+
+        .stat-label {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, transparent 100%);
+            z-index: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .contact-card {
+            background: var(--secondary-dark);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            transition: var(--transition);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-gold);
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+        }
+
+        .contact-card h3 {
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-card p {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        .contact-card a {
+            color: var(--accent-gold);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Map Container */
+        .map-container {
+            margin-top: 3rem;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            height: 400px;
+            background: var(--secondary-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .map-placeholder {
+            text-align: center;
+            color: var(--text-gray);
+        }
+
+        .map-link {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.8rem 1.5rem;
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .map-link:hover {
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+            padding: 3rem 2rem 1rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--accent-gold);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: var(--text-gray);
+            text-decoration: none;
+            line-height: 1.8;
+            font-size: 0.9rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-gold);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-gold);
+            text-decoration: none;
+            transition: var(--transition);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .social-icon:hover {
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        /* Fixed WhatsApp Button */
+        .whatsapp-fixed {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 9999;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        .whatsapp-fixed a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            transition: var(--transition);
+            text-decoration: none;
+            position: relative;
+        }
+
+        .whatsapp-fixed a:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+        }
+
+        .whatsapp-fixed svg {
+            width: 30px;
+            height: 30px;
+            fill: white;
+        }
+
+        .whatsapp-tooltip {
+            position: absolute;
+            right: 70px;
+            background: var(--secondary-dark);
+            color: var(--text-light);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            border: 1px solid var(--accent-gold);
+        }
+
+        .whatsapp-fixed a:hover .whatsapp-tooltip {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--primary-dark);
+                flex-direction: column;
+                padding: 1rem;
+                border-top: 1px solid rgba(212, 175, 55, 0.2);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .whatsapp-fixed {
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .whatsapp-tooltip {
+                display: none;
+            }
+        }
+
+        /* Loading Animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#" class="logo">SALİH CAN HIRDAVAT</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#urunler">Ürünler</a></li>
+                <li><a href="#hakkimizda">Hakkımızda</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+                <li><a href="https://wa.me/905533387230?text=Fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." target="_blank">WhatsApp</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>⚡</span>
+                <span>Profesyonel Ekipmanlar</span>
+            </div>
+            <h1>İzmir'in Güvenilir Hırdavat Adresi</h1>
+            <p class="hero-subtitle">Kaliteli el aletleri, akülü makineler ve profesyonel ekipmanlar. Görüntülü görüşme ile ürün tanıtımı yapılmaktadır.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/905533387230?text=Fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." class="btn btn-primary" target="_blank">
+                    <span>📱</span> Hemen WhatsApp'tan Yazın
+                </a>
+                <a href="#urunler" class="btn btn-secondary">
+                    <span>🔧</span> Ürünleri İncele
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="feature-card fade-in">
+            <div class="feature-icon">🚚</div>
+            <h3>Hızlı Teslimat</h3>
+            <p>İzmir içi hızlı teslimat imkanı</p>
+        </div>
+        <div class="feature-card fade-in">
+            <div class="feature-icon">🎥</div>
+            <h3>Görüntülü Tanıtım</h3>
+            <p>WhatsApp üzerinden canlı ürün gösterimi</p>
+        </div>
+        <div class="feature-card fade-in">
+            <div class="feature-icon">✅</div>
+            <h3>Garanti</h3>
+            <p>Tüm ürünlerde garanti ve servis desteği</p>
+        </div>
+        <div class="feature-card fade-in">
+            <div class="feature-icon">💬</div>
+            <h3>7/24 Destek</h3>
+            <p>WhatsApp üzerinden anında iletişim</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="urunler">
+        <div class="section-header fade-in">
+            <h2>Profesyonel Ürünlerimiz</h2>
+            <p>Endüstriyel kalitede, profesyonel kullanıma uygun el aletleri ve makineler. Fiyat ve detaylı bilgi için WhatsApp'tan ulaşabilirsiniz.</p>
+        </div>
+
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card fade-in">
+                <div class="product-image-container">
+                    <img src="https://i.ibb.co/0jhhmH3N/img-1.png" alt="12 inç Akülü Zincirli Testere" class="product-image">
+                    <span class="product-badge">ÇOK SATAN</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">12 inç Akülü Zincirli Testere</h3>
+                    <p class="product-description">Profesyonel odun kesme testeresi, şarjlı ağaç kesme motoru</p>
+                    <ul class="product-features">
+                        <li>Güçlü akü performansı</li>
+                        <li>Profesyonel zincir sistemi</li>
+                        <li>Ergonomic tasarım</li>
+                    </ul>
+                    <div class="video-call-note">
+                        <span>📹</span>
+                        <span>Görüntülü görüşme ile ürün tanıtımı yapılmaktadır</span>
+                    </div>
+                    <a href="https://wa.me/905533387230?text=12%20inç%20Akülü%20Zincirli%20Testere%20hakkında%20fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." class="whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp'tan Bilgi Al
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card fade-in">
+                <div class="product-image-container">
+                    <img src="https://i.ibb.co/zWhhzKT5/img-2.png" alt="Akülü Mini Dal Budama Testeresi" class="product-image">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Akülü Mini Dal Budama Testeresi</h3>
+                    <p class="product-description">Tek elle kullanılabilen mini zincirli testere, bahçe bakımı için ideal</p>
+                    <ul class="product-features">
+                        <li>Hafif ve kompakt tasarım</li>
+                        <li>Tek elle kullanım</li>
+                        <li>Yüksek kesme kapasitesi</li>
+                    </ul>
+                    <div class="video-call-note">
+                        <span>📹</span>
+                        <span>Görüntülü görüşme ile ürün tanıtımı yapılmaktadır</span>
+                    </div>
+                    <a href="https://wa.me/905533387230?text=Akülü%20Mini%20Dal%20Budama%20Testeresi%20hakkında%20fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." class="whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp'tan Bilgi Al
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card fade-in">
+                <div class="product-image-container">
+                    <img src="https://i.ibb.co/Mx6Pj7M8/img-3.png" alt="Akülü Budama Makası Kimmeer Plus" class="product-image">
+                    <span class="product-badge">YENİ</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Akülü Budama Makası – Kimmeer Plus</h3>
+                    <p class="product-description">Profesyonel bahçe budama makası, şarjlı kesim gücü</p>
+                    <ul class="product-features">
+                        <li>Şarjlı uzun süreli kullanım</li>
+                        <li>Keskin bıçaklar</li>
+                        <li>Profesyonel sonuç</li>
+                    </ul>
+                    <div class="video-call-note">
+                        <span>📹</span>
+                        <span>Görüntülü görüşme ile ürün tanıtımı yapılmaktadır</span>
+                    </div>
+                    <a href="https://wa.me/905533387230?text=Akülü%20Budama%20Makası%20Kimmeer%20Plus%20hakkında%20fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." class="whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp'tan Bilgi Al
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card fade-in">
+                <div class="product-image-container">
+                    <img src="https://i.ibb.co/j9p9VyR3/img-4.png" alt="Şarjlı El Süpürgesi ve Hava Üfleyici" class="product-image">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Şarjlı El Süpürgesi & Hava Üfleyici</h3>
+                    <p class="product-description">2'si 1 arada – vakum + üfleme fonksiyonu, çok amaçlı kullanım</p>
+                    <ul class="product-features">
+                        <li>Çift fonksiyon (Vakum/Üfleme)</li>
+                        <li>Şarjlı kullanım</li>
+                        <li>Taşınabilir tasarım</li>
+                    </ul>
+                    <div class="video-call-note">
+                        <span>📹</span>
+                        <span>Görüntülü görüşme ile ürün tanıtımı yapılmaktadır</span>
+                    </div>
+                    <a href="https://wa.me/905533387230?text=Şarjlı%20El%20Süpürgesi%20ve%20Hava%20Üfleyici%20hakkında%20fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." class="whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp'tan Bilgi Al
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card fade-in">
+                <div class="product-image-container">
+                    <img src="https://i.ibb.co/TDcRKmDm/img-5.png" alt="Polisaj Makinesi Pasta Cila" class="product-image">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Polisaj Makinesi</h3>
+                    <p class="product-description">Profesyonel pasta cila makinesi, araç bakımı ve parlatma işlemleri</p>
+                    <ul class="product-features">
+                        <li>Ayarlanabilir hız</li>
+                        <li>Profesyonel sonuç</li>
+                        <li>Ergonomik tutuş</li>
+                    </ul>
+                    <div class="video-call-note">
+                        <span>📹</span>
+                        <span>Görüntülü görüşme ile ürün tanıtımı yapılmaktadır</span>
+                    </div>
+                    <a href="https://wa.me/905533387230?text=Polisaj%20Makinesi%20hakkında%20fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." class="whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp'tan Bilgi Al
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card fade-in">
+                <div class="product-image-container">
+                    <img src="https://i.ibb.co/wZd6W9zX/img-6.png" alt="Mermer Fayans Kesme Makinesi Portek" class="product-image">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Mermer & Fayans Kesme Makinesi – Portek</h3>
+                    <p class="product-description">Profesyonel ıslak kuru kesim, inşaat ve tadilat işleri için</p>
+                    <ul class="product-features">
+                        <li>Islak/Kuru kesim</li>
+                        <li>Güçlü motor</li>
+                        <li>Hassas kesim ayarı</li>
+                    </ul>
+                    <div class="video-call-note">
+                        <span>📹</span>
+                        <span>Görüntülü görüşme ile ürün tanıtımı yapılmaktadır</span>
+                    </div>
+                    <a href="https://wa.me/905533387230?text=Mermer%20ve%20Fayans%20Kesme%20Makinesi%20Portek%20hakkında%20fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." class="whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp'tan Bilgi Al
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card fade-in">
+                <div class="product-image-container">
+                    <img src="https://i.ibb.co/1YZFCVk9/img-7.png" alt="Akülü Basınçlı Yıkama Tabancası Haktaş" class="product-image">
+                    <span class="product-badge">POPÜLER</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Akülü Basınçlı Yıkama Tabancası – Haktaş</h3>
+                    <p class="product-description">Taşınabilir basınçlı yıkama, araç ve dış mekan temizliği</p>
+                    <ul class="product-features">
+                        <li>Yüksek basınç gücü</li>
+                        <li>Şarjlı kullanım</li>
+                        <li>Taşınabilir tasarım</li>
+                    </ul>
+                    <div class="video-call-note">
+                        <span>📹</span>
+                        <span>Görüntülü görüşme ile ürün tanıtımı yapılmaktadır</span>
+                    </div>
+                    <a href="https://wa.me/905533387230?text=Akülü%20Basınçlı%20Yıkama%20Tabancası%20Haktaş%20hakkında%20fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." class="whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp'tan Bilgi Al
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card fade-in">
+                <div class="product-image-container">
+                    <img src="https://i.ibb.co/M5C6Vf2R/img-8.png" alt="Lokma Takımı Seti 108 Parça" class="product-image">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Lokma Takımı Seti (108 Parça)</h3>
+                    <p class="product-description">Kapsamlı profesyonel lokma seti, tamir ve bakım işleri için</p>
+                    <ul class="product-features">
+                        <li>108 parça komple set</li>
+                        <li>Krom vanadyum çelik</li>
+                        <li>Profesyonel kalite</li>
+                    </ul>
+                    <div class="video-call-note">
+                        <span>📹</span>
+                        <span>Görüntülü görüşme ile ürün tanıtımı yapılmaktadır</span>
+                    </div>
+                    <a href="https://wa.me/905533387230?text=108%20Parça%20Lokma%20Takımı%20Seti%20hakkında%20fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." class="whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp'tan Bilgi Al
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="product-card fade-in">
+                <div class="product-image-container">
+                    <img src="https://i.ibb.co/MDz4F1z9/img-9.png" alt="Akü Takviye ve Hava Kompresörü Jump Starter" class="product-image">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Akü Takviye & Hava Kompresörü</h3>
+                    <p class="product-description">Jump starter ve hava kompresörü bir arada, acil durumlar için vazgeçilmez</p>
+                    <ul class="product-features">
+                        <li>Akü takviye özelliği</li>
+                        <li>Hava kompresörü</li>
+                        <li>LED aydınlatma</li>
+                    </ul>
+                    <div class="video-call-note">
+                        <span>📹</span>
+                        <span>Görüntülü görüşme ile ürün tanıtımı yapılmaktadır</span>
+                    </div>
+                    <a href="https://wa.me/905533387230?text=Akü%20Takviye%20ve%20Hava%20Kompresörü%20Jump%20Starter%20hakkında%20fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." class="whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp'tan Bilgi Al
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 10 -->
+            <div class="product-card fade-in">
+                <div class="product-image-container">
+                    <img src="https://i.ibb.co/qF7BksNH/img-10.png" alt="Akülü Tilki Kuyruğu Testere Haktaş" class="product-image">
+                    <span class="product-badge">ÖNERİLEN</span>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Akülü Tilki Kuyruğu Testere – Haktaş</h3>
+                    <p class="product-description">Profesyonel kıl testere, ince kesimler ve detay işçilik için</p>
+                    <ul class="product-features">
+                        <li>Hassas kesim</li>
+                        <li>Değişken hız kontrolü</li>
+                        <li>Profesyonel kullanım</li>
+                    </ul>
+                    <div class="video-call-note">
+                        <span>📹</span>
+                        <span>Görüntülü görüşme ile ürün tanıtımı yapılmaktadır</span>
+                    </div>
+                    <a href="https://wa.me/905533387230?text=Akülü%20Tilki%20Kuyruğu%20Testere%20Haktaş%20hakkında%20fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." class="whatsapp-btn" target="_blank">
+                        <span>💬</span> WhatsApp'tan Bilgi Al
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="hakkimizda">
+        <div class="about-container">
+            <div class="about-content fade-in">
+                <h2>Neden Salih Can Hırdavat?</h2>
+                <p>İzmir Konak'ta hizmet veren Salih Can Hırdavat, profesyonel el aletleri ve endüstriyel ekipmanlar konusunda uzmanlaşmıştır. Müşterilerimize sadece ürün değil, çözüm sunuyoruz.</p>
+                <p>WhatsApp üzerinden görüntülü görüşme imkanı ile ürünlerimizi canlı olarak inceleyebilir, detaylı bilgi alabilirsiniz. Kalite ve müşteri memnuniyeti bizim önceliğimizdir.</p>
+                
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Yıllık Deneyim</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1000+</span>
+                        <span class="stat-label">Mutlu Müşteri</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">7/24</span>
+                        <span class="stat-label">WhatsApp Destek</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Müşteri Memnuniyeti</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image fade-in">
+                <div style="background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%); height: 400px; display: flex; align-items: center; justify-content: center; border-radius: 15px; border: 1px solid rgba(212, 175, 55, 0.2);">
+                    <div style="text-align: center; color: var(--accent-gold);">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">⚡</div>
+                        <h3 style="color: var(--text-light); margin-bottom: 0.5rem;">Salih Can Hırdavat</h3>
+                        <p style="color: var(--text-gray);">İzmir Konak - Çankaya Metro</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="iletisim">
+        <div class="section-header fade-in">
+            <h2>İletişim</h2>
+            <p>Size yardımcı olmaktan mutluluk duyarız. WhatsApp üzerinden 7/24 ulaşabilirsiniz.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card fade-in">
+                <div class="contact-icon">📱</div>
+                <h3>WhatsApp</h3>
+                <p>Hızlı yanıt garantisi</p>
+                <a href="https://wa.me/905533387230?text=Fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." target="_blank">0553 338 72 30</a>
+            </div>
+            
+            <div class="contact-card fade-in">
+                <div class="contact-icon">📍</div>
+                <h3>Adres</h3>
+                <p>İsmet Kaptan Mah.</p>
+                <p>1364 Sok. No:8 Konak/İzmir</p>
+                <p style="font-size: 0.8rem; color: var(--accent-gold); margin-top: 0.5rem;">(Çankaya Metro Yakını)</p>
+            </div>
+            
+            <div class="contact-card fade-in">
+                <div class="contact-icon">🕐</div>
+                <h3>Çalışma Saatleri</h3>
+                <p>Pazartesi - Cumartesi</p>
+                <p>09:00 - 19:00</p>
+            </div>
+
+            <div class="contact-card fade-in">
+                <div class="contact-icon">🎥</div>
+                <h3>Görüntülü Görüşme</h3>
+                <p>Ürün tanıtımı için</p>
+                <a href="https://wa.me/905533387230?text=Görüntülü%20görüşme%20için%20yazıyorum" target="_blank">Randevu Al</a>
+            </div>
+        </div>
+
+        <div class="map-container fade-in">
+            <div class="map-placeholder">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🗺️</div>
+                <h3 style="color: var(--text-light); margin-bottom: 0.5rem;">Konum Bilgisi</h3>
+                <p>İsmet Kaptan Mah. 1364 Sok. No:8 Konak/İzmir</p>
+                <a href="https://yandex.com.tr/harita/11505/izmir/house/1364_sok_no_10/Zk4YdwNgTUQEQF1ifXhzcn5nYg==/inside/" target="_blank" class="map-link">Haritada Görüntüle</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Salih Can Hırdavat</h3>
+                <p>İzmir'in güvenilir hırdavat adresi. Profesyonel el aletleri ve endüstriyel ekipmanlar.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/salihcanhirdavat" target="_blank" class="social-icon" title="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/salihcanhirdavat" target="_blank" class="social-icon" title="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    </a>
+                    <a href="https://www.tiktok.com/@cndmr2754?_r=1&_t=ZS-93b4ClOJ8Fz" target="_blank" class="social-icon" title="TikTok">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Hızlı Linkler</h3>
+                <p><a href="#urunler">Ürünler</a></p>
+                <p><a href="#hakkimizda">Hakkımızda</a></p>
+                <p><a href="#iletisim">İletişim</a></p>
+                <p><a href="https://wa.me/905533387230" target="_blank">WhatsApp</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>İletişim Bilgileri</h3>
+                <p>📍 İsmet Kaptan Mah. 1364 Sok. No:8 Konak/İzmir</p>
+                <p>📱 0553 338 72 30</p>
+                <p>🚇 Çankaya Metro Yakını</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Salih Can Hırdavat. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Fixed WhatsApp Button -->
+    <div class="whatsapp-fixed">
+        <a href="https://wa.me/905533387230?text=Fiyat%20ve%20detaylı%20bilgi%20için%20size%20yazıyorum." target="_blank" aria-label="WhatsApp'tan Yazın">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <span class="whatsapp-tooltip">Fiyat için yazın</span>
+        </a>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Scroll Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
+
+        // Smooth Scroll for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('navLinks').classList.remove('active');
+                }
+            });
+        });
+
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(10, 10, 10, 0.98)';
+            } else {
+                header.style.background = 'rgba(10, 10, 10, 0.95)';
+            }
+        });
+    </script>
+</body>
+</html>
